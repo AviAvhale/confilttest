@@ -1,1 +1,1 @@
-this is the conflict line
+this is the new line form feature
